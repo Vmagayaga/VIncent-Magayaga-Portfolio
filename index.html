@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vincent S. Magayaga | AutoCAD Operator Portfolio</title>
+<meta name="description" content="AutoCAD drafting portfolio: architectural, structural, and plumbing drawings for a five-storey steel and glass recreational and wellness building in Antipolo City.">
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--text:#14213d;--muted:#5b6573;--line:#dde1e7;--accent:#c2620f;--accent-ink:#fff;--hero:#14213d;--hero-text:#fff;--hero-muted:#c9d1dc;--shadow:0 1px 2px rgba(20,33,61,.08),0 6px 20px rgba(20,33,61,.06);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e131c;--surface:#171e2b;--text:#e8ecf2;--muted:#9aa5b5;--line:#2a3345;--accent:#f09a4a;--accent-ink:#1a1206;--hero:#0a0f18;--shadow:none}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e131c;--surface:#171e2b;--text:#e8ecf2;--muted:#9aa5b5;--line:#2a3345;--accent:#f09a4a;--accent-ink:#1a1206;--hero:#0a0f18;--shadow:none}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-text-size-adjust:100%}
+a{color:inherit}
+.skip{position:absolute;left:-999px;top:8px;background:var(--accent);color:var(--accent-ink);padding:8px 14px;border-radius:6px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header.nav{position:sticky;top:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px}
+.brand{font-weight:700;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--accent)}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap;justify-content:flex-end}
+nav a{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:.95rem;font-weight:600}
+nav a:hover{color:var(--text);background:var(--bg)}
+.hero{background:var(--hero);color:var(--hero-text)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem;margin:0 0 12px}
+.hero h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;margin:0 0 8px;letter-spacing:-.01em}
+.hero .role{font-size:1.25rem;color:var(--hero-muted);margin:0 0 20px}
+.hero p.lead{color:var(--hero-muted);max-width:58ch;margin:0 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:700;text-decoration:none;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--hero-text);border-color:rgba(255,255,255,.35)}
+.btn:hover{filter:brightness(1.08)}
+.hero figure{margin:0}
+.hero img{width:100%;height:auto;display:block;border-radius:14px;border:6px solid #fff;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.hero figcaption{font-size:.82rem;color:var(--hero-muted);margin-top:10px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-34px;position:relative;z-index:2}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:2rem;line-height:1.1;color:var(--accent)}
+.stat span{color:var(--muted);font-size:.92rem}
+section{padding:64px 0 8px}
+h2{font-size:1.7rem;margin:0 0 6px;letter-spacing:-.01em}
+h2::after{content:"";display:block;width:48px;height:4px;background:var(--accent);border-radius:2px;margin-top:10px}
+.sub{color:var(--muted);margin:14px 0 28px;max-width:70ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:var(--shadow)}
+.panel h3{margin:0 0 10px;font-size:1.1rem}
+.panel dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px}
+.panel dt{color:var(--muted);font-size:.9rem}
+.panel dd{margin:0;font-weight:600}
+.ticks{list-style:none;margin:0;padding:0}
+.ticks li{position:relative;padding-left:24px;margin:0 0 10px}
+.ticks li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
+.filters button{font:inherit;font-weight:600;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer;min-height:44px}
+.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.card[hidden]{display:none}
+.open{all:unset;display:flex;flex-direction:column;width:100%;height:100%;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:zoom-in;box-shadow:var(--shadow);transition:transform .15s,border-color .15s}
+.open:hover{transform:translateY(-3px);border-color:var(--accent)}
+.open:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.thumb{display:block;background:#fff;aspect-ratio:4/3;overflow:hidden;border-bottom:1px solid var(--line)}
+.thumb img{width:100%;height:100%;object-fit:contain;display:block}
+.cap{display:block;padding:12px 14px 14px}
+.code{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.06em;color:var(--accent);margin-right:8px}
+.ttl{font-weight:700}
+.sc{display:block;color:var(--muted);font-size:.9rem;margin-top:2px}
+.team{color:var(--muted);font-size:.95rem}
+footer{margin-top:72px;border-top:1px solid var(--line);padding:28px 0 36px;color:var(--muted);font-size:.9rem}
+#lb{position:fixed;inset:0;z-index:50;background:rgba(8,12,20,.94);display:none;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+#lb.on{display:flex}
+.lbbar{display:flex;align-items:center;gap:10px;padding:10px 14px;color:#fff}
+.lbbar .t{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lbbar .t small{color:#aab4c3;font-weight:400;margin-left:8px}
+.lbbar button{font:inherit;color:#fff;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:8px;min-width:44px;min-height:44px;padding:0 12px;cursor:pointer}
+.lbbar button:hover{background:rgba(255,255,255,.22)}
+.stage{flex:1;overflow:auto;display:flex;padding:8px;-webkit-overflow-scrolling:touch}
+.stage img{margin:auto;background:#fff;max-width:100%;max-height:100%;cursor:zoom-in;display:block}
+.stage.z img{max-width:none;max-height:none;width:240%;cursor:zoom-out}
+@media (max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-top:40px;padding-bottom:56px}.two{grid-template-columns:1fr}.stats{grid-template-columns:1fr;margin-top:-24px}nav a{padding:8px 9px;font-size:.88rem}.brand{font-size:.95rem}header.nav .wrap{flex-wrap:wrap;padding-top:6px;padding-bottom:6px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.open{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to drawings</a>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#top">VINCENT S. <span>MAGAYAGA</span></a>
+<nav aria-label="Main"><ul><li><a href="#project">Project</a></li><li><a href="#work">Drawings</a></li><li><a href="#about">About</a></li></ul></nav>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<p class="eyebrow">Portfolio</p>
+<h1>Vincent S. Magayaga</h1>
+<p class="role">AutoCAD Operator</p>
+<p class="lead">Construction Engineering student with hands-on AutoCAD drafting experience across architectural, structural, and plumbing drawing sets. The sheets below are selected from my coursework and group projects, including Revit models.</p>
+<div class="btns"><a class="btn" href="#work">View the drawings</a><a class="btn ghost" href="#project">About the project</a></div>
+</div>
+<figure><img src="images/hero.jpg" alt="Rendered view of the five-storey steel and glass building with green vertical landscaping and a sweeping green metal roof curve"><figcaption>Isometric view from sheet AR-01</figcaption></figure>
+</div></div>
+<div class="wrap"><div class="stats" role="list">
+<div class="stat" role="listitem"><b>27</b><span>selected drawing sheets</span></div>
+<div class="stat" role="listitem"><b>4</b><span>drawing sets: architectural, structural, plumbing, Revit</span></div>
+<div class="stat" role="listitem"><b>6</b><span>levels: basement to fifth floor, plus roof</span></div>
+</div></div>
+
+<section id="project"><div class="wrap">
+<h2>Featured project</h2>
+<p class="sub">A five-storey steel and glass recreational and wellness building with passive solar design, drafted as a group project at Antipolo Institute of Technology.</p>
+<div class="two">
+<div class="panel"><h3>Project details</h3>
+<dl><dt>Title</dt><dd>A Five Storey Steel and Glass Recreational and Wellness Building with Passive Solar Design</dd>
+<dt>Location</dt><dd>Dela Paz, Antipolo City</dd>
+<dt>Owner</dt><dd>St. Botolph Development Corporation</dd>
+<dt>School</dt><dd>Antipolo Institute of Technology (AiTECH)</dd>
+<dt>Sheet size</dt><dd>A3 title-blocked sheets</dd></dl>
+<p class="team">Drawn as a team with Hannah T. Barcelona, Marylyn J. Barnobal, Mark Emil J. Japon, John Erick M. Peraman, and Mica R. Velez.</p><p class="team">Also in the gallery: Revit plots for a proposed two-storey, four-classroom school building, and a 3D sanitary line and septic tank design.</p></div>
+<div class="panel"><h3>What this drawing set shows</h3>
+<ul class="ticks">
+<li>Site development, floor plans, elevations, sections, and door and window details</li>
+<li>Foundation plan, floor framing plans, and beam, column, footing, slab, and stair details</li>
+<li>Water line and sanitary layouts with isometric pipe diagrams</li>
+<li>Consistent dimensioning, grid lines, callouts, and title blocks on every sheet</li>
+</ul></div>
+</div></div></section>
+
+<section id="work"><div class="wrap">
+<h2>Drawings</h2>
+<p class="sub">Select any sheet to open it full size. Use the filters to browse by discipline.</p>
+<div class="filters" role="group" aria-label="Filter drawings by discipline">
+<button type="button" data-f="all" aria-pressed="true">All (27)</button>
+<button type="button" data-f="arch" aria-pressed="false">Architectural (7)</button>
+<button type="button" data-f="struct" aria-pressed="false">Structural (8)</button>
+<button type="button" data-f="plumb" aria-pressed="false">Plumbing (6)</button>
+<button type="button" data-f="revit" aria-pressed="false">Revit (6)</button>
+</div>
+<ul class="grid" id="grid">
+<li class="card" data-d="arch"><button type="button" class="open" aria-label="View larger: AR-01 Site Development Plan, Vicinity Map, Location Plan and Isometric View"><span class="thumb"><img src="images/sheet-01.jpg" alt="Architectural drawing sheet AR-01: Site Development Plan, Vicinity Map, Location Plan and Isometric View" loading="lazy" decoding="async"></span><span class="cap"><span class="code">AR-01</span><span class="ttl">Site Development Plan, Vicinity Map, Location Plan and Isometric View</span></span></button></li>
+<li class="card" data-d="arch"><button type="button" class="open" aria-label="View larger: AR-02 Floor Plans, Basement and roof plan"><span class="thumb"><img src="images/sheet-02.jpg" alt="Architectural drawing sheet AR-02: Floor Plans, Basement and roof plan" loading="lazy" decoding="async"></span><span class="cap"><span class="code">AR-02</span><span class="ttl">Floor Plans</span><span class="sc">Basement and roof plan</span></span></button></li>
+<li class="card" data-d="arch"><button type="button" class="open" aria-label="View larger: AR-02 Floor Plans, First and second floor plans"><span class="thumb"><img src="images/sheet-03.jpg" alt="Architectural drawing sheet AR-02: Floor Plans, First and second floor plans" loading="lazy" decoding="async"></span><span class="cap"><span class="code">AR-02</span><span class="ttl">Floor Plans</span><span class="sc">First and second floor plans</span></span></button></li>
+<li class="card" data-d="arch"><button type="button" class="open" aria-label="View larger: AR-02 Floor Plans, Fifth floor and roof top plans"><span class="thumb"><img src="images/sheet-04.jpg" alt="Architectural drawing sheet AR-02: Floor Plans, Fifth floor and roof top plans" loading="lazy" decoding="async"></span><span class="cap"><span class="code">AR-02</span><span class="ttl">Floor Plans</span><span class="sc">Fifth floor and roof top plans</span></span></button></li>
+<li class="card" data-d="arch"><button type="button" class="open" aria-label="View larger: AR-03 Elevations, Left side and front elevations"><span class="thumb"><img src="images/sheet-05.jpg" alt="Architectural drawing sheet AR-03: Elevations, Left side and front elevations" loading="lazy" decoding="async"></span><span class="cap"><span class="code">AR-03</span><span class="ttl">Elevations</span><span class="sc">Left side and front elevations</span></span></button></li>
+<li class="card" data-d="arch"><button type="button" class="open" aria-label="View larger: AR-04 Sectional Plans, Longitudinal and transverse sections"><span class="thumb"><img src="images/sheet-06.jpg" alt="Architectural drawing sheet AR-04: Sectional Plans, Longitudinal and transverse sections" loading="lazy" decoding="async"></span><span class="cap"><span class="code">AR-04</span><span class="ttl">Sectional Plans</span><span class="sc">Longitudinal and transverse sections</span></span></button></li>
+<li class="card" data-d="arch"><button type="button" class="open" aria-label="View larger: AR-05 Doors and Windows Schedule"><span class="thumb"><img src="images/sheet-07.jpg" alt="Architectural drawing sheet AR-05: Doors and Windows Schedule" loading="lazy" decoding="async"></span><span class="cap"><span class="code">AR-05</span><span class="ttl">Doors and Windows Schedule</span></span></button></li><li class="card" data-d="struct"><button type="button" class="open" aria-label="View larger: ST-01 Foundation Plan"><span class="thumb"><img src="images/sheet-08.jpg" alt="Structural drawing sheet ST-01: Foundation Plan" loading="lazy" decoding="async"></span><span class="cap"><span class="code">ST-01</span><span class="ttl">Foundation Plan</span></span></button></li>
+<li class="card" data-d="struct"><button type="button" class="open" aria-label="View larger: ST-02 Framing Plans, First and second floor"><span class="thumb"><img src="images/sheet-09.jpg" alt="Structural drawing sheet ST-02: Framing Plans, First and second floor" loading="lazy" decoding="async"></span><span class="cap"><span class="code">ST-02</span><span class="ttl">Framing Plans</span><span class="sc">First and second floor</span></span></button></li>
+<li class="card" data-d="struct"><button type="button" class="open" aria-label="View larger: ST-02 Framing Plans, Fifth floor and roof"><span class="thumb"><img src="images/sheet-10.jpg" alt="Structural drawing sheet ST-02: Framing Plans, Fifth floor and roof" loading="lazy" decoding="async"></span><span class="cap"><span class="code">ST-02</span><span class="ttl">Framing Plans</span><span class="sc">Fifth floor and roof</span></span></button></li>
+<li class="card" data-d="struct"><button type="button" class="open" aria-label="View larger: ST-03 Beam Details, Typical beam detail, connections, beam schedule"><span class="thumb"><img src="images/sheet-11.jpg" alt="Structural drawing sheet ST-03: Beam Details, Typical beam detail, connections, beam schedule" loading="lazy" decoding="async"></span><span class="cap"><span class="code">ST-03</span><span class="ttl">Beam Details</span><span class="sc">Typical beam detail, connections, beam schedule</span></span></button></li>
+<li class="card" data-d="struct"><button type="button" class="open" aria-label="View larger: ST-04 Footing and Column Details, Mat footing, column and footing schedule, wall section"><span class="thumb"><img src="images/sheet-12.jpg" alt="Structural drawing sheet ST-04: Footing and Column Details, Mat footing, column and footing schedule, wall section" loading="lazy" decoding="async"></span><span class="cap"><span class="code">ST-04</span><span class="ttl">Footing and Column Details</span><span class="sc">Mat footing, column and footing schedule, wall section</span></span></button></li>
+<li class="card" data-d="struct"><button type="button" class="open" aria-label="View larger: ST-06 Column, Beam Framing and Stair Details, Column schedule, stair plan and section"><span class="thumb"><img src="images/sheet-13.jpg" alt="Structural drawing sheet ST-06: Column, Beam Framing and Stair Details, Column schedule, stair plan and section" loading="lazy" decoding="async"></span><span class="cap"><span class="code">ST-06</span><span class="ttl">Column, Beam Framing and Stair Details</span><span class="sc">Column schedule, stair plan and section</span></span></button></li>
+<li class="card" data-d="struct"><button type="button" class="open" aria-label="View larger: ST-07 Formworks and Scaffolding Details"><span class="thumb"><img src="images/sheet-14.jpg" alt="Structural drawing sheet ST-07: Formworks and Scaffolding Details" loading="lazy" decoding="async"></span><span class="cap"><span class="code">ST-07</span><span class="ttl">Formworks and Scaffolding Details</span></span></button></li>
+<li class="card" data-d="struct"><button type="button" class="open" aria-label="View larger: ST-08 Typical Slab and Concrete Floor Slab Details"><span class="thumb"><img src="images/sheet-15.jpg" alt="Structural drawing sheet ST-08: Typical Slab and Concrete Floor Slab Details" loading="lazy" decoding="async"></span><span class="cap"><span class="code">ST-08</span><span class="ttl">Typical Slab and Concrete Floor Slab Details</span></span></button></li><li class="card" data-d="plumb"><button type="button" class="open" aria-label="View larger: PL-02 Water Line Isometric Views, Basement and first floor"><span class="thumb"><img src="images/sheet-16.jpg" alt="Plumbing drawing sheet PL-02: Water Line Isometric Views, Basement and first floor" loading="lazy" decoding="async"></span><span class="cap"><span class="code">PL-02</span><span class="ttl">Water Line Isometric Views</span><span class="sc">Basement and first floor</span></span></button></li>
+<li class="card" data-d="plumb"><button type="button" class="open" aria-label="View larger: PL-02 Water Line Isometric Views, Fourth and fifth floor"><span class="thumb"><img src="images/sheet-17.jpg" alt="Plumbing drawing sheet PL-02: Water Line Isometric Views, Fourth and fifth floor" loading="lazy" decoding="async"></span><span class="cap"><span class="code">PL-02</span><span class="ttl">Water Line Isometric Views</span><span class="sc">Fourth and fifth floor</span></span></button></li>
+<li class="card" data-d="plumb"><button type="button" class="open" aria-label="View larger: PL-02 Sanitary Layout and Isometric Diagram, Basement"><span class="thumb"><img src="images/sheet-18.jpg" alt="Plumbing drawing sheet PL-02: Sanitary Layout and Isometric Diagram, Basement" loading="lazy" decoding="async"></span><span class="cap"><span class="code">PL-02</span><span class="ttl">Sanitary Layout and Isometric Diagram</span><span class="sc">Basement</span></span></button></li>
+<li class="card" data-d="plumb"><button type="button" class="open" aria-label="View larger: PL-02 Sanitary Layout and Isometric Diagram, First floor"><span class="thumb"><img src="images/sheet-19.jpg" alt="Plumbing drawing sheet PL-02: Sanitary Layout and Isometric Diagram, First floor" loading="lazy" decoding="async"></span><span class="cap"><span class="code">PL-02</span><span class="ttl">Sanitary Layout and Isometric Diagram</span><span class="sc">First floor</span></span></button></li>
+<li class="card" data-d="plumb"><button type="button" class="open" aria-label="View larger: PL-02 Sanitary Layout and Isometric Diagram, Fifth floor"><span class="thumb"><img src="images/sheet-20.jpg" alt="Plumbing drawing sheet PL-02: Sanitary Layout and Isometric Diagram, Fifth floor" loading="lazy" decoding="async"></span><span class="cap"><span class="code">PL-02</span><span class="ttl">Sanitary Layout and Isometric Diagram</span><span class="sc">Fifth floor</span></span></button></li>
+<li class="card" data-d="plumb"><button type="button" class="open" aria-label="View larger: PL-04 Sanitary Line Isometric Layout, Top floor"><span class="thumb"><img src="images/sheet-21.jpg" alt="Plumbing drawing sheet PL-04: Sanitary Line Isometric Layout, Top floor" loading="lazy" decoding="async"></span><span class="cap"><span class="code">PL-04</span><span class="ttl">Sanitary Line Isometric Layout</span><span class="sc">Top floor</span></span></button></li>
+<li class="card" data-d="revit"><button type="button" class="open" aria-label="View larger: Perspective View, Proposed two-storey, four-classroom school building"><span class="thumb"><img src="images/sheet-22.jpg" alt="Revit drawing sheet: Perspective View, Proposed two-storey, four-classroom school building" loading="lazy" decoding="async"></span><span class="cap"><span class="code">REVIT</span><span class="ttl">Perspective View</span><span class="sc">Proposed two-storey, four-classroom school building</span></span></button></li>
+<li class="card" data-d="revit"><button type="button" class="open" aria-label="View larger: Floor Plans, First and second floor plans"><span class="thumb"><img src="images/sheet-23.jpg" alt="Revit drawing sheet: Floor Plans, First and second floor plans" loading="lazy" decoding="async"></span><span class="cap"><span class="code">REVIT</span><span class="ttl">Floor Plans</span><span class="sc">First and second floor plans</span></span></button></li>
+<li class="card" data-d="revit"><button type="button" class="open" aria-label="View larger: Front and Rear Elevations, Proposed two-storey, four-classroom school building"><span class="thumb"><img src="images/sheet-24.jpg" alt="Revit drawing sheet: Front and Rear Elevations, Proposed two-storey, four-classroom school building" loading="lazy" decoding="async"></span><span class="cap"><span class="code">REVIT</span><span class="ttl">Front and Rear Elevations</span><span class="sc">Proposed two-storey, four-classroom school building</span></span></button></li>
+<li class="card" data-d="revit"><button type="button" class="open" aria-label="View larger: Left and Right Side Elevations, Proposed two-storey, four-classroom school building"><span class="thumb"><img src="images/sheet-25.jpg" alt="Revit drawing sheet: Left and Right Side Elevations, Proposed two-storey, four-classroom school building" loading="lazy" decoding="async"></span><span class="cap"><span class="code">REVIT</span><span class="ttl">Left and Right Side Elevations</span><span class="sc">Proposed two-storey, four-classroom school building</span></span></button></li>
+<li class="card" data-d="revit"><button type="button" class="open" aria-label="View larger: Door and Window Schedule, Doors D1 and D2, windows W1 and W2"><span class="thumb"><img src="images/sheet-26.jpg" alt="Revit drawing sheet: Door and Window Schedule, Doors D1 and D2, windows W1 and W2" loading="lazy" decoding="async"></span><span class="cap"><span class="code">REVIT</span><span class="ttl">Door and Window Schedule</span><span class="sc">Doors D1 and D2, windows W1 and W2</span></span></button></li>
+<li class="card" data-d="revit"><button type="button" class="open" aria-label="View larger: Sanitary Line 3D Drawing and Septic Tank Design, Septic tank layout with digestion and leaching chambers"><span class="thumb"><img src="images/sheet-27.jpg" alt="Revit drawing sheet: Sanitary Line 3D Drawing and Septic Tank Design, Septic tank layout with digestion and leaching chambers" loading="lazy" decoding="async"></span><span class="cap"><span class="code">REVIT</span><span class="ttl">Sanitary Line 3D Drawing and Septic Tank Design</span><span class="sc">Septic tank layout with digestion and leaching chambers</span></span></button></li>
+</ul>
+</div></section>
+
+<section id="about"><div class="wrap">
+<h2>About</h2>
+<div class="two">
+<div class="panel"><h3>Background</h3>
+<p>I am a Construction Engineering student at Antipolo Institute of Technology (AiTECH). I draft in AutoCAD and Revit and enjoy turning a building concept into clear, well-dimensioned drawings that other trades can build from.</p></div>
+<div class="panel"><h3>Drafting strengths</h3>
+<ul class="ticks">
+<li>Plans, elevations, and sections with accurate dimensioning</li>
+<li>Structural framing, schedules, and connection details</li>
+<li>Pipe layouts and isometric diagrams for water and sanitary systems</li>
+<li>Coordinating one building across several levels and disciplines</li><li>3D models and plot sheets in Revit</li>
+</ul></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">Vincent S. Magayaga | AutoCAD Operator Portfolio | Drawings produced at Antipolo Institute of Technology</div></footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Drawing viewer">
+<div class="lbbar">
+<button type="button" id="prev" aria-label="Previous drawing">&#8592;</button>
+<div class="t" id="lbt" aria-live="polite"></div>
+<button type="button" id="zoom" aria-label="Toggle zoom">Zoom</button>
+<button type="button" id="next" aria-label="Next drawing">&#8594;</button>
+<button type="button" id="close" aria-label="Close viewer">Close</button>
+</div>
+<div class="stage" id="stage"><img id="lbi" alt=""></div>
+</div>
+<script>
+(function(){
+var cards=[].slice.call(document.querySelectorAll('.card')),lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbt=document.getElementById('lbt'),stage=document.getElementById('stage'),cur=-1,last=null;
+function vis(){return cards.filter(function(c){return !c.hidden;});}
+document.querySelectorAll('.filters button').forEach(function(b){b.addEventListener('click',function(){
+ var f=b.getAttribute('data-f');
+ document.querySelectorAll('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});
+ cards.forEach(function(c){c.hidden=!(f==='all'||c.getAttribute('data-d')===f);});
+});});
+function show(i){var v=vis();if(!v.length)return;cur=(i+v.length)%v.length;var c=v[cur],im=c.querySelector('img');
+ lbi.src=im.src;lbi.alt=im.alt;stage.classList.remove('z');stage.scrollTo(0,0);
+ lbt.innerHTML='';lbt.appendChild(document.createTextNode(c.querySelector('.code').textContent+'  '+c.querySelector('.ttl').textContent));
+ var s=c.querySelector('.sc');if(s){var m=document.createElement('small');m.textContent=s.textContent;lbt.appendChild(m);}}
+function open(c){last=document.activeElement;lb.classList.add('on');document.body.style.overflow='hidden';show(vis().indexOf(c));document.getElementById('close').focus();}
+function close(){lb.classList.remove('on');document.body.style.overflow='';if(last)last.focus();}
+cards.forEach(function(c){c.querySelector('.open').addEventListener('click',function(){open(c);});});
+document.getElementById('close').onclick=close;
+document.getElementById('prev').onclick=function(){show(cur-1);};
+document.getElementById('next').onclick=function(){show(cur+1);};
+function tz(){stage.classList.toggle('z');}
+document.getElementById('zoom').onclick=tz;lbi.onclick=tz;
+lb.addEventListener('click',function(e){if(e.target===lb||e.target===stage)close();});
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;
+ if(e.key==='Escape')close();else if(e.key==='ArrowLeft')show(cur-1);else if(e.key==='ArrowRight')show(cur+1);
+ else if(e.key==='Tab'){var f=[].slice.call(lb.querySelectorAll('button'));var i=f.indexOf(document.activeElement);
+  if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus();}else if(!e.shiftKey&&i===f.length-1){e.preventDefault();f[0].focus();}}});
+})();
+</script>
+</body>
+</html>
